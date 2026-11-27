@@ -1,0 +1,10 @@
+spring:
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+  cloud:
+    config:
+      enabled: false
+eureka:
+  client:
+    enabled: false
