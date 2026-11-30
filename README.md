@@ -8,6 +8,10 @@ Con Java 21, Config Server y Eureka activos, ejecutá:
 ./mvnw.cmd spring-boot:run
 ```
 
+## API de productos
+
+Abrí [Swagger UI](http://127.0.0.1:8082/swagger-ui/index.html) con el servicio en marcha. La [especificación OpenAPI en JSON](http://127.0.0.1:8082/v3/api-docs) documenta los cuerpos y respuestas. Para el alta, usá un ID de cliente creado en `customer-service`.
+
 | Endpoint | Respuestas |
 | --- | --- |
 | `POST /products` | `201` con el producto o `400` por entrada inválida |
